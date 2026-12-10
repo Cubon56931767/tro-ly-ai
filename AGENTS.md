@@ -1,0 +1,3 @@
+# Ghi chú cho agent
+
+- **Repo công khai (`Cubon56931767/tro-ly-ai`):** bản sạch của repo này, không có lịch sử riêng. Mỗi khi gộp tính năng mới vào `main`, chạy `python3 cong-khai/xuat_cong_khai.py --kiem-thu --day` trên `main` mới nhất (cần `gitleaks`: `go install github.com/zricethezav/gitleaks/v8@latest`, và `bun`). Script chỉ lấy file đã commit, bỏ file nội bộ (sổ tiến độ, báo cáo, kiểm tra bảo mật), thay `ho-so.md` và `chia-se.md` bằng file mẫu, thay đường dẫn máy bằng chữ chung, rồi dừng nếu còn mẫu cấm hay gitleaks báo. Thêm file nội bộ hay dữ liệu cá nhân mới thì thêm vào `bo_qua` trong `cong-khai/quy-tac.json`; README công khai ở `cong-khai/them/`. Không bao giờ đẩy lịch sử repo riêng lên repo công khai.

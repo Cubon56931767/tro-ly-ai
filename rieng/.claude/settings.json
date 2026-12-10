@@ -1,0 +1,80 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "additionalDirectories": [
+      "/Users/chumay/tro-ly/le-tan",
+      "/Users/chumay/tro-ly/hop-thu",
+      "/Users/chumay/.tro-ly-kenh/telegram-le-tan",
+      "/Users/chumay/.tro-ly-kenh/imessage-le-tan",
+      "/Users/chumay/personal-site/data/trang-khach"
+    ],
+    "allow": [
+      "mcp__plugin_telegram_telegram__*",
+      "WebSearch",
+      "Edit(~/tro-ly/rieng/**)",
+      "Edit(~/tro-ly/le-tan/trang-thai.md)"
+    ],
+    "ask": [
+      "Edit(~/tro-ly/hop-thu/**)",
+      "Edit(~/tro-ly/le-tan/danh-ba.json)",
+      "Edit(~/tro-ly/le-tan/chia-se.md)",
+      "Edit(~/tro-ly/le-tan/CLAUDE.md)",
+      "Edit(~/tro-ly/le-tan/.claude/**)",
+      "Edit(~/tro-ly/rieng/.claude/**)",
+      "Edit(~/tro-ly/scripts/**)",
+      "Edit(~/.tro-ly-kenh/**)",
+      "Edit(~/tro-ly/rieng/.env*)",
+      "Edit(~/tro-ly/rieng/bunfig.toml)"
+    ],
+    "deny": [
+      "Read(~/.tro-ly-kenh/**/.env)",
+      "Edit(~/.tro-ly-kenh/**/.env)",
+      "Bash(claude *)",
+      "Bash(*/claude *)",
+      "Bash(*/claude)"
+    ],
+    "disableAutoMode": "disable",
+    "disableBypassPermissionsMode": "disable"
+  },
+  "crossSessionInbound": "refuse",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/chumay/.bun/bin/bun",
+            "args": [
+              "--config=/dev/null",
+              "--no-env-file",
+              "/Users/chumay/tro-ly/scripts/tu-cho-phep.ts"
+            ],
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/chumay/.bun/bin/bun",
+            "args": [
+              "--config=/dev/null",
+              "--no-env-file",
+              "/Users/chumay/tro-ly/scripts/danh-gia-yeu-cau.ts"
+            ],
+            "timeout": 120
+          }
+        ]
+      }
+    ]
+  },
+  "enabledPlugins": {
+    "cc-plugin-easel@builtin": false,
+    "cc-plugin-plugin-authoring@builtin": false
+  }
+}

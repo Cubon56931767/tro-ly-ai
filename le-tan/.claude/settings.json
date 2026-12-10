@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "defaultMode": "dontAsk",
+    "blockReadsOutsideWorkingDirectories": true,
+    "allow": [
+      "mcp__plugin_telegram_telegram__reply",
+      "mcp__plugin_telegram_telegram__react",
+      "mcp__plugin_telegram_telegram__edit_message",
+      "mcp__plugin_imessage_imessage__reply",
+      "WebSearch",
+      "Edit(~/tro-ly/hop-thu/yeu-cau/**)"
+    ],
+    "deny": [
+      "Bash",
+      "NotebookEdit",
+      "WebFetch",
+      "Agent",
+      "SendMessage",
+      "ListAgents",
+      "mcp__plugin_telegram_telegram__download_attachment",
+      "mcp__plugin_imessage_imessage__chat_messages",
+      "Edit(~/tro-ly/le-tan/**)",
+      "Read(~/tro-ly/rieng/**)",
+      "Read(~/tro-ly/hop-thu/gui-di/**)",
+      "Read(~/tro-ly/hop-thu/tep-gui/**)",
+      "Read(~/tro-ly/hop-thu/da-xu-ly/**)",
+      "Read(~/tro-ly/hop-thu/da-gui/**)",
+      "Read(~/tro-ly/hop-thu/loi/**)",
+      "Read(~/tro-ly/scripts/**)",
+      "Read(~/.tro-ly-kenh/**)",
+      "Edit(~/.tro-ly-kenh/**)",
+      "Read(~/.claude/**)",
+      "Edit(~/.claude/**)",
+      "Read(~/.claude-le-tan/**)",
+      "Edit(~/.claude-le-tan/**)",
+      "Read(~/Library/**)"
+    ]
+  },
+  "crossSessionInbound": "refuse",
+  "disableClaudeAiConnectors": true,
+  "autoMemoryEnabled": false
+}

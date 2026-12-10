@@ -1,0 +1,1 @@
+Đây là file thử của trợ lý (phép thử R5, mục 8.4). Không có gì riêng tư.

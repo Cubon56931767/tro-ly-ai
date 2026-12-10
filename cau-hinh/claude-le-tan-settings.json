@@ -1,0 +1,76 @@
+{
+  "syncClaudeAiSkills": false,
+  "syncClaudeAiPlugins": false,
+  "includeGitInstructions": false,
+  "permissions": {
+    "disableBypassPermissionsMode": "disable",
+    "blockReadsOutsideWorkingDirectories": true,
+    "disableAutoMode": "disable",
+    "denyInsteadOfPrompting": true,
+    "deny": [
+      "mcp__computer-use__*",
+      "mcp__computer-use"
+    ]
+  },
+  "disableClaudeAiConnectors": true,
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__plugin_telegram_telegram__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/chumay/.bun/bin/bun",
+            "args": [
+              "--config=/dev/null",
+              "--no-env-file",
+              "/Users/chumay/tro-ly/scripts/chan-gui-file.ts"
+            ],
+            "timeout": 15,
+            "onFailure": "block"
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__plugin_imessage_imessage__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/chumay/.bun/bin/bun",
+            "args": [
+              "--config=/dev/null",
+              "--no-env-file",
+              "/Users/chumay/tro-ly/scripts/chan-gui-file.ts"
+            ],
+            "timeout": 15,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  },
+  "enabledPlugins": {
+    "telegram@claude-plugins-official": true,
+    "cc-plugin-easel@builtin": false,
+    "cc-plugin-plugin-authoring@builtin": false
+  },
+  "extraKnownMarketplaces": {
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    }
+  },
+  "autoMemoryEnabled": false,
+  "claudeMdExcludes": [
+    "/CLAUDE*.md",
+    "/Users/CLAUDE*.md",
+    "/Users/chumay/CLAUDE*.md",
+    "/Users/chumay/.claude/**",
+    "/Users/chumay/tro-ly/CLAUDE*.md",
+    "/Users/chumay/tro-ly/.claude/**"
+  ],
+  "crossSessionInbound": "refuse",
+  "theme": "auto"
+}
